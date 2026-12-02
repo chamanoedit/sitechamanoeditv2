@@ -831,14 +831,18 @@ const FAQ = [
    ============================================================ */
 const buyURL = (() => {
   let url; try { url = new URL(CONFIG.CHECKOUT); } catch(e){ return CONFIG.CHECKOUT; }
-  const qs = new URLSearchParams(location.search);
-  let saved = {}; try { saved = JSON.parse(sessionStorage.getItem("chama_utms") || "{}"); } catch(e){}
-  const keys = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","fbclid"];
-  const data = Object.assign({}, saved);
-  keys.forEach(k => { const v = qs.get(k); if (v) data[k] = v; });
-  try { sessionStorage.setItem("chama_utms", JSON.stringify(data)); } catch(e){}
-  keys.forEach(k => { if (data[k]) url.searchParams.set(k, data[k]); });
-  url.searchParams.set("sck", CONFIG.SCK + (data.utm_source ? "_" + data.utm_source : ""));
+  /* mesma chave e mesmo formato do site principal (a query string da 1ª visita na sessão),
+     pra quem chega pelo chamanoedit.com e clica no pack não perder a origem da venda */
+  const KEY = "chama_utms";
+  let guardado = location.search.length > 1 ? location.search : "";
+  if (guardado) { try { sessionStorage.setItem(KEY, guardado); } catch(e){} }
+  else { try { guardado = sessionStorage.getItem(KEY) || ""; } catch(e){} }
+  if (guardado.charAt(0) === "{") guardado = "";
+  const data = new URLSearchParams(guardado);
+  ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","fbclid"].forEach(k => {
+    const v = data.get(k); if (v) url.searchParams.set(k, v);
+  });
+  url.searchParams.set("sck", CONFIG.SCK + (data.get("utm_source") ? "_" + data.get("utm_source") : ""));
   return url.toString();
 })();
 document.querySelectorAll("[data-buy]").forEach(a => {
