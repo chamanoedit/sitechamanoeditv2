@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHAMAPRO — o painel que faltava no Premiere</title>
+  <meta name="description" content="Painel para Adobe Premiere Pro com nove ferramentas: baixar vídeos, trilhas, efeitos sonoros, separar voz, cortar respiros, transições com som, guias de safe zone, predefinições e rastreio. Mac e Windows. R$ 197.">
+  <meta property="og:title" content="CHAMAPRO — o painel que faltava no Premiere">
+  <meta property="og:description" content="Nove ferramentas num painel dentro do Premiere Pro. Mac e Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://chamanoedit.com/chamapro/assets/og.jpg">
+  <meta property="og:url" content="https://chamanoedit.com/chamapro/">
+  <meta name="theme-color" content="#060606">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..900&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FF0000"/><circle cx="32" cy="32" r="22.5" fill="none" stroke="#fff" stroke-width="4"/><g fill="#fff"><rect x="23" y="20.5" width="6" height="6"/><rect x="35" y="20.5" width="6" height="6"/><rect x="17" y="26.5" width="6" height="6"/><rect x="29" y="26.5" width="6" height="6"/><rect x="41" y="26.5" width="6" height="6"/></g><path d="M 15.5 36.4 A 18 18 0 0 0 48.5 36.4" fill="none" stroke="#fff" stroke-width="4"/></symbol>
+      <symbol id="i-download" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 6v7M7.2 10.4 10 13.2l2.8-2.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-music" viewBox="0 0 20 20"><path d="M8 15.5V5.2l8-1.7v10.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="5.8" cy="15.5" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="13.8" cy="13.7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+      <symbol id="i-sfx" viewBox="0 0 20 20"><path d="M3.5 8v4h3l4 3.2V4.8L6.5 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M13 7.5a3.5 3.5 0 0 1 0 5M15.2 5.3a6.5 6.5 0 0 1 0 9.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 20 20"><rect x="7.3" y="3" width="5.4" height="9" rx="2.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 9.5a5 5 0 0 0 10 0M10 14.5V17M7.5 17h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+      <symbol id="i-breath" viewBox="0 0 20 20"><path d="M2.5 10h2.2l1.5-4 2 8 2-6 1.6 3h1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.5 10h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="1.5 2"/></symbol>
+      <symbol id="i-trans" viewBox="0 0 20 20"><rect x="2.5" y="5" width="15" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 5v10M12 5v10" stroke="currentColor" stroke-width="1.7" stroke-dasharray="2 2"/></symbol>
+      <symbol id="i-guide" viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7.7 3v14M12.3 3v14M3 7.7h14M3 12.3h14" stroke="currentColor" stroke-width="1.2" opacity=".75"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 20 20"><path d="M11 2.5 4.5 11h4.5l-1 6.5L15.5 9H11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-track" viewBox="0 0 20 20"><rect x="3" y="5" width="8" height="8" rx="1.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-dasharray="2.2 1.8"/><path d="M7 9c2.5 0 4 3 7 3 1.3 0 2.2-.5 3-1.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="7" cy="9" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-target" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="1" fill="currentColor"/></symbol>
+      <symbol id="i-click" viewBox="0 0 20 20"><path d="M7 3.5v9l2.3-2.1 1.9 4.4 2-.9-1.9-4.3 3.1-.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+      <symbol id="i-laptop" viewBox="0 0 20 20"><rect x="4" y="4.5" width="12" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 15.5h15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 9.5C8 19.2 5 15.5 5 11V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z M4 7.5 12 12l8-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="14" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11.3 10.8 19 3.5M16 6.5l2.5 2.5M14 8.5l2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M10 12.5v5l4.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#topo" aria-label="CHAMAPRO, início"><svg><use href="#i-mark"/></svg><span>CHAMAPRO</span></a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#instalar">Instalação</a>
+      <a href="#preco">Preço</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-fire btn-sm" href="https://pay.hotmart.com/I108426688B" rel="noopener">Comprar</a>
+  </header>
+
+  <main id="topo">
+    <!-- ============ HERÓI (lâmina preta + vídeo de fundo) ============ -->
+    <section class="lamina lamina-preta hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <!-- o vídeo de fundo entra em assets/hero.mp4 -->
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+          <source src="assets/hero.mp4" type="video/mp4">
+        </video>
+        <div class="leak leak-1"></div>
+        <div class="leak leak-2"></div>
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow"><svg><use href="#i-mark"/></svg>Painel para Premiere Pro · Mac e Windows</p>
+        <h1 id="hero-title" class="title title-hero">
+          <span class="line">O plugin que faltava</span>
+          <span class="tape">no seu Premiere</span>
+        </h1>
+        <p class="hero-lead">Nove ferramentas num painel, ao lado da timeline. Baixar, trilha, som, voz, respiros, transição, guia, efeito e rastreio — com um clique.</p>
+        <div class="hero-cta">
+          <a class="btn btn-fire" href="https://pay.hotmart.com/I108426688B" rel="noopener">Quero o CHAMAPRO <span class="btn-price">R$ 197</span></a>
+          <a class="btn btn-ghost" href="#ferramentas">Ver as ferramentas</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="tira" data-tira="a" data-dir="1" aria-hidden="true"></div>
+
+    <!-- ============ FERRAMENTAS (lâmina branca) ============ -->
+    <section class="lamina lamina-branca" id="ferramentas" aria-labelledby="t-tools">
+      <div class="wrap">
+        <h2 id="t-tools" class="title reveal">
+          <span class="line">Nove ferramentas</span>
+          <span class="tape">num só painel</span>
+        </h2>
+        <p class="sub reveal">Cada aba resolve uma coisa que você faz todo dia. Tudo cai na timeline numa faixa livre: nada é apagado, nada sai de sincronia.</p>
+        <div class="pills reveal" role="tablist" aria-label="Ferramentas do painel">
+          <button role="tab" aria-selected="true" data-go="0"><svg><use href="#i-download"/></svg>Baixar</button>
+          <button role="tab" aria-selected="false" data-go="1"><svg><use href="#i-music"/></svg>Trilhas</button>
+          <button role="tab" aria-selected="false" data-go="2"><svg><use href="#i-sfx"/></svg>Efeitos sonoros</button>
+          <button role="tab" aria-selected="false" data-go="3"><svg><use href="#i-mic"/></svg>Separar voz</button>
+          <button role="tab" aria-selected="false" data-go="4"><svg><use href="#i-breath"/></svg>Respiros</button>
+          <button role="tab" aria-selected="false" data-go="5"><svg><use href="#i-trans"/></svg>Transições</button>
+          <button role="tab" aria-selected="false" data-go="6"><svg><use href="#i-guide"/></svg>Guias</button>
+          <button role="tab" aria-selected="false" data-go="7"><svg><use href="#i-bolt"/></svg>Efeitos</button>
+          <button role="tab" aria-selected="false" data-go="8"><svg><use href="#i-track"/></svg>Movimento</button>
+        </div>
+      </div>
+
+      <div class="deck reveal" tabindex="0" aria-label="Ferramentas, use as setas para passar">
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/youtube.png" width="380" height="820" alt="Aba Baixar do painel com um vídeo do YouTube pronto para baixar"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-download"/></svg>Baixar</span>
+            <h3>Cole o link. O vídeo cai na timeline.</h3>
+            <p>YouTube, Instagram Reels, TikTok e Pinterest. Vídeo, só o áudio ou só um trecho, convertido para H.264 ou ProRes e colocado no playhead.</p>
+            <ul class="facts"><li>Prévia com player para marcar início e fim</li><li>Até 4K, com aviso quando o site segura a resolução</li><li>Pinterest: imagem, carrossel ou vídeo do pin</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/trilhas.png" width="380" height="820" loading="lazy" alt="Aba Trilhas com a lista de músicas e formas de onda"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-music"/></svg>Trilhas</span>
+            <h3>Sua biblioteca de músicas, com busca e onda.</h3>
+            <p>As trilhas da sua pasta aparecem com forma de onda, duração e favoritos. Você ouve, acha pelo nome e insere no playhead.</p>
+            <ul class="facts"><li>Busca pelo nome, sem se preocupar com acento</li><li>Prévia tocando antes de inserir</li><li>Favoritas no topo</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/sfx.png" width="380" height="820" loading="lazy" alt="Aba Efeitos sonoros com categorias e sons"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-sfx"/></svg>Efeitos sonoros</span>
+            <h3>Whoosh, click, notificação: um clique e está no clipe.</h3>
+            <p>As pastas de efeitos viram categorias. Selecione os clipes na timeline e aplique em todos de uma vez, ou solte no playhead.</p>
+            <ul class="facts"><li>Categorias por pasta, com a onda de cada som</li><li>Aplica em vários clipes de uma vez</li><li>Sempre numa faixa de áudio livre</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/vozes.png" width="380" height="820" loading="lazy" alt="Aba Separar voz com as opções de separação"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-mic"/></svg>Separar voz</span>
+            <h3>Tira a voz da música. Ou a música da voz.</h3>
+            <p>Escolha voz e música ou quatro faixas, e os stems voltam importados e alinhados na timeline, com o áudio original silenciado se você quiser.</p>
+            <ul class="facts"><li>Só o trecho usado pelo clipe é processado</li><li>Usa a GPU quando houver</li><li>Voz, bateria, baixo e o resto</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/respiros.png" width="380" height="820" loading="lazy" alt="Aba Respiros do painel"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-breath"/></svg>Respiros</span>
+            <h3>Corta os respiros. A timeline continua sincronizada.</h3>
+            <p>O painel analisa a fala, corta as pausas e junta o resto, quadro a quadro. A trilha acompanha e uma cópia da sequência fica guardada.</p>
+            <ul class="facts"><li>Timeline inteira ou só o clipe</li><li>Analise e ajuste a margem antes de cortar</li><li>Cortes exatos no quadro, com ripple</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/transicoes.png" width="380" height="820" loading="lazy" alt="Aba Transições do painel"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-trans"/></svg>Transições</span>
+            <h3>Transição com som, centralizada no corte.</h3>
+            <p>Seus overlays em .mov e .mp4 entram no playhead com a mesclagem certa, preenchendo o quadro, e com o som junto.</p>
+            <ul class="facts"><li>Tela, Adição, Clarear, Sobrepor…</li><li>O som embutido ou um áudio com o mesmo nome</li><li>Prévia em movimento ao passar o mouse</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/guias.png" width="380" height="820" loading="lazy" alt="Aba Guias com a interface do TikTok sobre o vídeo"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-guide"/></svg>Guias</span>
+            <h3>Veja o vídeo como o seguidor vê.</h3>
+            <p>Safe zone do TikTok, do Reels e do Shorts, com a interface do app desenhada por cima. Entra como guia na timeline e sai com um clique.</p>
+            <ul class="facts"><li>Modelos de cada rede, atualizados</li><li>Grade de terços e linhas personalizadas</li><li>Substitui a guia anterior em vez de empilhar</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/efeitos.png" width="380" height="820" loading="lazy" alt="Aba Efeitos com a galeria de predefinições"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-bolt"/></svg>Efeitos</span>
+            <h3>Suas predefinições em galeria, com prévia.</h3>
+            <p>O painel lê as predefinições do seu Premiere e mostra cada uma numa miniatura que anima. Um clique aplica nos clipes selecionados, com os keyframes.</p>
+            <ul class="facts"><li>Busca por nome, pasta ou efeito</li><li>Zoom, shake, limiter, equalizador, reverb</li><li>Keyframes recriados do jeito que você desenhou</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="shot"><img src="assets/shots/movimento.png" width="380" height="820" loading="lazy" alt="Aba Movimento com a caixa de rastreio sobre o objeto"></figure>
+          <div class="card-copy">
+            <span class="kicker"><svg><use href="#i-track"/></svg>Movimento</span>
+            <h3>Rastreio e estabilização sem abrir o After.</h3>
+            <p>Marque o objeto num quadro. O painel rastreia o clipe e faz texto, imagem ou vídeo seguir — ou trava o objeto no centro, ou estabiliza o plano.</p>
+            <ul class="facts"><li>Completa os quadros em que o objeto some</li><li>Seguir, Estabilizar e Centralizar</li><li>Chaves numa camada Transformar</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="wrap deck-nav">
+        <button class="round" data-step="-1" aria-label="Ferramenta anterior"><svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+        <div class="dots" aria-hidden="true"></div>
+        <button class="round" data-step="1" aria-label="Próxima ferramenta"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </section>
+
+    <!-- ============ INSTALAÇÃO (lâmina laranja) ============ -->
+    <section class="lamina lamina-laranja" id="instalar" aria-labelledby="t-inst">
+      <div class="wrap">
+        <h2 id="t-inst" class="title reveal">
+          <span class="line">Instalou, ativou,</span>
+          <span class="tape">editou.</span>
+        </h2>
+        <p class="sub reveal">Roda dentro do seu Premiere, encaixado onde você quiser. Os motores de download, conversão e separação baixam sozinhos no primeiro uso.</p>
+        <div class="steps">
+          <div class="step reveal"><svg><use href="#i-box"/></svg><h3>Instala</h3><p>Mac: instalador .pkg assinado. Windows: .zip com o passo a passo.</p></div>
+          <div class="step reveal"><svg><use href="#i-key"/></svg><h3>Ativa</h3><p>Abre o painel e digita o e-mail usado na compra pela Hotmart.</p></div>
+          <div class="step reveal"><svg><use href="#i-play"/></svg><h3>Edita</h3><p>Janela › Extensões › CHAMAPRO. O painel fica ao lado da timeline.</p></div>
+        </div>
+        <dl class="specs reveal">
+          <div><dt>Premiere Pro</dt><dd>2022 ou mais novo</dd></div>
+          <div><dt>Mac</dt><dd>Apple Silicon e Intel · macOS 12+</dd></div>
+          <div><dt>Windows</dt><dd>10 e 11 · 64 bits</dd></div>
+          <div><dt>Internet</dt><dd>Só para baixar e atualizar</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="tira tira-x" data-tira="b" aria-hidden="true"></div>
+
+    <!-- ============ PREÇO (lâmina preta) ============ -->
+    <section class="lamina lamina-preta" id="preco" aria-labelledby="t-price">
+      <div class="wrap">
+        <h2 id="t-price" class="title reveal">
+          <span class="line">Um painel.</span>
+          <span class="tape">Tudo dentro.</span>
+        </h2>
+        <div class="price-stage">
+          <span class="sticker s1" aria-hidden="true"><svg><use href="#i-download"/></svg></span>
+          <span class="sticker s2" aria-hidden="true"><svg><use href="#i-mic"/></svg></span>
+          <span class="sticker s3" aria-hidden="true"><svg><use href="#i-track"/></svg></span>
+          <span class="sticker s4" aria-hidden="true"><svg><use href="#i-music"/></svg></span>
+          <span class="sticker s5" aria-hidden="true"><svg><use href="#i-guide"/></svg></span>
+          <span class="sticker s6" aria-hidden="true"><svg><use href="#i-breath"/></svg></span>
+          <div class="price-card reveal">
+            <p class="pc-name"><svg><use href="#i-mark"/></svg>CHAMAPRO</p>
+            <p class="pc-price"><small>R$</small>197</p>
+            <p class="pc-note">pagamento único · 1 ano de acesso</p>
+            <a class="btn btn-fire btn-wide" href="https://pay.hotmart.com/I108426688B" rel="noopener">Garantir o CHAMAPRO</a>
+            <p class="pc-safe">Compra segura pela Hotmart</p>
+            <p class="pc-rule"><span>Inclui</span></p>
+            <ul class="chips">
+              <li>Baixar</li><li>Trilhas</li><li>Efeitos sonoros</li><li>Separar voz</li><li>Respiros</li><li>Transições</li><li>Guias</li><li>Efeitos</li><li>Movimento</li>
+            </ul>
+            <p class="pc-rule"><span>Pra você</span></p>
+            <ul class="chips chips-alt">
+              <li>Mac e Windows</li><li>1 ano de atualizações</li><li>Ativação pelo e-mail</li>
+            </ul>
+            <p class="guarantee"><svg><use href="#i-shield"/></svg><span><strong>7 dias de garantia</strong> pela Hotmart: não gostou, devolvemos.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DÚVIDAS (lâmina branca) ============ -->
+    <section class="lamina lamina-branca" id="duvidas" aria-labelledby="t-faq">
+      <div class="wrap">
+        <h2 id="t-faq" class="title reveal">
+          <span class="line">Antes de</span>
+          <span class="tape">comprar</span>
+        </h2>
+        <div class="faq reveal">
+          <details><summary>Funciona em qual versão do Premiere?<svg><use href="#i-plus"/></svg></summary><p>Do Premiere Pro 2022 (22.0) em diante, no Mac e no Windows. O painel abre em Janela › Extensões › CHAMAPRO.</p></details>
+          <details><summary>Preciso instalar mais alguma coisa?<svg><use href="#i-plus"/></svg></summary><p>Não. Os motores de download e conversão (e o de separação de voz, se você usar) são baixados pelo próprio painel no primeiro uso e se atualizam sozinhos.</p></details>
+          <details><summary>As trilhas, efeitos e transições vêm junto?<svg><use href="#i-plus"/></svg></summary><p>O painel mostra o que está nas pastas Trilhas, SFX e Transições em Documentos › CHAMAPRO. Coloque ali os seus arquivos ou os packs que você já tem; cada pasta vira uma categoria.</p></details>
+          <details><summary>Posso baixar qualquer vídeo?<svg><use href="#i-plus"/></svg></summary><p>O painel baixa o que você tem direito de usar: o seu conteúdo, referências com licença, material liberado pelo autor. Antes de cada download ele pede essa confirmação.</p></details>
+          <details><summary>Como funciona a licença?<svg><use href="#i-plus"/></svg></summary><p>Depois da compra, abra o painel e digite o e-mail usado na Hotmart. A licença vale por 1 ano a partir da compra, com todas as atualizações desse período.</p></details>
+          <details><summary>E se eu não gostar?<svg><use href="#i-plus"/></svg></summary><p>Você tem 7 dias de garantia pela Hotmart. Pede o reembolso e pronto, sem perguntas.</p></details>
+        </div>
+        <div class="end reveal">
+          <p class="end-line">Bora editar sem sair do Premiere?</p>
+          <a class="btn btn-fire" href="https://pay.hotmart.com/I108426688B" rel="noopener">Quero o CHAMAPRO <span class="btn-price">R$ 197</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-word" aria-hidden="true">CHAMAPRO</p>
+    <div class="wrap foot-row">
+      <span>© CHAMAPRO · CHAMA NO EDIT · <a href="https://instagram.com/chamadegui" rel="noopener">@chamadegui</a></span>
+      <span>Adobe e Premiere Pro são marcas da Adobe Inc. YouTube, Instagram, TikTok e Pinterest pertencem aos seus donos.</span>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
