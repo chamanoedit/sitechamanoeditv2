@@ -66,9 +66,6 @@ svg { flex: none; }
 /* ---------- herói ---------- */
 .hero { margin-top: 8px; min-height: calc(100svh - 16px); display: grid; place-items: center; padding: 120px max(5vw, 16px) 110px; isolation: isolate; }
 .hero-bg { position: absolute; inset: 0; z-index: -1; background: #0b0b0b; overflow: hidden; }
-.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s; }
-.hero.has-video .hero-video { opacity: 1; }
-.hero.has-video .leak { opacity: 0.35; }
 .leak { position: absolute; width: 70vmax; height: 70vmax; border-radius: 50%; filter: blur(30px); transition: opacity 1s; }
 .leak-1 { left: -25vmax; bottom: -40vmax; background: radial-gradient(circle, rgba(255, 84, 0, 0.55), transparent 62%); animation: drift 16s ease-in-out infinite alternate; }
 .leak-2 { right: -30vmax; top: -42vmax; background: radial-gradient(circle, rgba(255, 122, 26, 0.32), transparent 62%); animation: drift 21s ease-in-out infinite alternate-reverse; }

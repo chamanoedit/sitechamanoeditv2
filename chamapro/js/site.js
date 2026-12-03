@@ -48,11 +48,6 @@
   const io = new IntersectionObserver((entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.01 });
   $$('.reveal').forEach((el) => io.observe(el));
 
-  // ---------- vídeo de fundo (assets/hero.mp4) ----------
-  const hero = $('.hero'), video = $('.hero-video');
-  if (video) {
-    video.addEventListener('loadeddata', () => { hero.classList.add('has-video'); const pr = video.play(); if (pr && pr.catch) pr.catch(() => {}); });
-  }
 
   // ---------- carrossel das ferramentas ----------
   const deck = $('.deck');
