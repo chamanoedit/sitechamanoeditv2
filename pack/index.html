@@ -1,469 +1,71 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHAMAPACK — 346 presets para Premiere Pro</title>
-<meta name="description" content="346 presets .prfpset para Premiere Pro em 5 packs: texto, PNG, efeitos, câmera e áudio. Importa uma vez, arrasta no clipe e pronto. Só funciona no Premiere Pro." />
-<meta name="theme-color" content="#08090C" />
-<link rel="icon" href="../assets/favicon.png" />
-<meta property="og:title" content="CHAMAPACK — 346 presets para Premiere Pro" />
-<meta property="og:description" content="Texto, PNG, efeitos, câmera e áudio em 5 packs .prfpset. Arrasta no clipe e pronto." />
-<meta property="og:type" content="website" />
-<meta property="og:image" content="https://chamanoedit.com/assets/pack/demo-pack.jpg" />
-
+<meta name="description" content="346 presets .prfpset para Premiere Pro em 5 packs: texto, PNG, efeitos, câmera e áudio. Importa uma vez, arrasta no clipe e pronto. Só funciona no Premiere Pro.">
+<meta name="theme-color" content="#060606">
+<link rel="icon" href="../assets/favicon.png">
+<meta property="og:title" content="CHAMAPACK — 346 presets para Premiere Pro">
+<meta property="og:description" content="Texto, PNG, efeitos, câmera e áudio em 5 packs .prfpset. Arrasta no clipe e pronto.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://chamanoedit.com/assets/pack/demo-pack.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" media="print" onload="this.media='all'"
-  href="https://fonts.googleapis.com/css2?family=Anton&family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"></noscript>
-
-<style>
-/* ============================================================
-   TOKENS
-   ============================================================ */
-:root{
-  --ink:#08090C;          /* fundo escuro */
-  --ink-2:#0D0F14;
-  --paper:#F0EDE6;        /* fundo claro (off-white) */
-  --paper-2:#FFFDF8;      /* cards no claro */
-  --line:rgba(255,255,255,.09);
-  --line-2:rgba(255,255,255,.16);
-  --line-d:rgba(24,20,14,.13);   /* linha no claro */
-  --txt:#EEF0F5;
-  --txt-d:#14151A;               /* texto no claro */
-  --muted:#8E94A6;
-  --muted-d:#6A6E7B;
-  --flame:#FF5C33;
-  --flame-2:#FFA23D;
-  --flame-d:#E03E14;             /* laranja legível no claro */
-  --violet:#8B7BFF;
-  --key:#FFD84D;
-  --key-d:#A87B00;
-  --green:#3DDC97;
-  --green-d:#0E8F5F;
-  --r:14px;
-  --maxw:1180px;
-  --ff-display:"Anton",Impact,sans-serif;
-  --ff-body:"Sora",system-ui,-apple-system,Segoe UI,sans-serif;
-  --ff-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--ink);color:var(--txt);
-  font-family:var(--ff-body);font-size:16px;line-height:1.6;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-img,video{max-width:100%;display:block}
-a{color:inherit}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--flame);outline-offset:3px;border-radius:4px}
-::selection{background:var(--flame);color:#fff}
-
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
-.sec{padding:88px 0}
-@media(max-width:600px){.sec{padding:64px 0}}
-.alt{background:var(--ink-2)}
-.head{max-width:66ch;margin-bottom:34px}
-
-/* tipografia -------------------------------------------------- */
-.kicker{
-  font-family:var(--ff-mono);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--muted);display:flex;align-items:center;gap:10px;margin:0 0 18px;
-}
-.kicker::before{content:"◆";color:var(--flame);font-size:9px;letter-spacing:0}
-h1,h2,h3{font-family:var(--ff-display);font-weight:400;letter-spacing:.01em;line-height:.95;margin:0 0 18px;text-transform:uppercase}
-h1{font-size:clamp(40px,6.2vw,70px)}
-h2{font-size:clamp(30px,4.6vw,52px)}
-h3{font-size:clamp(19px,2.2vw,24px);line-height:1.1}
-p{margin:0 0 16px}
-.lead{font-size:clamp(16px,1.9vw,19px);color:#C6CAD6;max-width:62ch}
-.muted{color:var(--muted)}
-.hl{color:var(--flame)}
-
-/* botões ------------------------------------------------------ */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  padding:17px 30px;border-radius:100px;font-weight:800;font-size:15.5px;
-  letter-spacing:.01em;text-decoration:none;transition:transform .18s,box-shadow .18s;
-}
-.btn--buy{
-  background:linear-gradient(100deg,var(--flame),var(--flame-2));color:#140800;
-  box-shadow:0 10px 34px -12px rgba(255,92,51,.9),inset 0 1px 0 rgba(255,255,255,.35);
-}
-.btn--buy:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(255,92,51,1)}
-.btn--ghost{border:1px solid var(--line-2);color:var(--txt);background:rgba(255,255,255,.03)}
-.btn--ghost:hover{background:rgba(255,255,255,.07)}
-.btn--sm{padding:12px 20px;font-size:14px}
-.btn--full{width:100%}
-.btn-sub{font-family:var(--ff-mono);font-size:12px;color:var(--muted);margin-top:12px;letter-spacing:.02em}
-/* "Quero o pack" no fim de cada seção: sempre leva pra #oferta, nunca direto pro checkout */
-.cta-sec{margin-top:36px}
-
-/* ============================================================
-   HERO
-   ============================================================ */
-.hero{position:relative;padding:34px 0 74px;overflow:hidden}
-.hero::before{
-  content:"";position:absolute;inset:-30% -10% auto -10%;height:80vh;pointer-events:none;
-  background:
-    radial-gradient(46% 42% at 50% 14%,rgba(255,92,51,.20),transparent 70%),
-    radial-gradient(38% 34% at 16% 6%,rgba(139,123,255,.14),transparent 72%),
-    radial-gradient(38% 34% at 84% 6%,rgba(139,123,255,.14),transparent 72%);
-  filter:blur(6px);
-}
-.hero-in{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center}
-.brand{
-  display:inline-flex;align-items:center;gap:0;font-family:var(--ff-display);
-  font-size:20px;letter-spacing:.02em;text-decoration:none;margin-bottom:30px;
-}
-.brand b{color:var(--flame);font-weight:400}
-.badge{
-  display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 9px;border-radius:100px;
-  border:1px solid rgba(139,123,255,.4);background:rgba(139,123,255,.1);
-  font-family:var(--ff-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#CFC8FF;
-  margin-bottom:22px;
-}
-.badge .pr{
-  width:20px;height:20px;border-radius:5px;background:#2A1A6E;color:#C9BFFF;
-  display:grid;place-items:center;font-weight:700;font-size:10px;font-family:var(--ff-body);letter-spacing:0;
-}
-@media(max-width:520px){.badge{font-size:9.5px;letter-spacing:.07em;padding:6px 12px 6px 8px}}
-.hero h1{max-width:16ch}
-.hero h1 span{display:block}
-.hero h1 .l2{color:var(--flame)}
-.hero .lead{margin:0 auto;max-width:58ch}
-
-.hero-stats{display:flex;flex-wrap:wrap;justify-content:center;margin:26px 0 30px}
-.stat{padding:0 24px;border-left:1px solid var(--line)}
-.stat:first-child{border-left:0}
-.stat b{display:block;font-family:var(--ff-display);font-size:28px;line-height:1}
-.stat span{font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-@media(max-width:520px){.stat{padding:0 14px}.stat b{font-size:24px}.stat span{font-size:9.5px;letter-spacing:.08em}}
-
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-top:30px}
-
-/* painel Efeitos do Premiere (as 5 pastas, com os nomes reais) */
-.fxp-wrap{position:relative;width:100%;max-width:640px;margin:0 auto}
-.fxp-wrap::before{
-  content:"";position:absolute;inset:-20px;border-radius:28px;pointer-events:none;
-  background:radial-gradient(70% 70% at 50% 50%,rgba(255,92,51,.22),transparent 70%);filter:blur(22px);
-}
-.fxp{position:relative;text-align:left;border:1px solid var(--line-2);border-radius:14px;overflow:hidden;
-  background:#14161C;box-shadow:0 40px 90px -50px #000}
-.fxp-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#1B1E25;border-bottom:1px solid var(--line);
-  font-family:var(--ff-mono);font-size:11.5px;color:#D9DCE4}
-.fxp-bar i{width:9px;height:9px;border-radius:50%;background:#3A3E48}
-.fxp-bar b{margin-left:8px;font-weight:500}
-.fxp-bar span{margin-left:auto;color:var(--muted);font-size:10.5px}
-.fxp-body{padding:8px 8px 10px;font-family:var(--ff-mono);font-size:12.5px}
-.fxp-row{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;color:#C9CDD7;
-  text-decoration:none;white-space:nowrap;min-width:0}
-.fxp-row .tw{width:10px;flex:none;color:#6E7486;font-size:10px}
-.fxp-row svg{flex:none;color:#8A90A0}
-.fxp-row .nm{overflow:hidden;text-overflow:ellipsis;min-width:0}
-.fxp-row .pre{color:#6E7486}
-.fxp-row .ct{margin-left:auto;flex:none;font-size:10.5px;color:var(--muted);padding:2px 8px;border-radius:100px;background:rgba(255,255,255,.05)}
-.fxp-row.l1{padding-left:26px}
-.fxp-row.l2{padding-left:46px;color:#AEB3C0}
-.fxp-row.mais{color:var(--muted);font-size:11.5px}
-a.fxp-row{transition:background .15s}
-a.fxp-row:hover{background:rgba(255,255,255,.05)}
-.fxp-row.on{background:rgba(255,92,51,.12);box-shadow:inset 0 0 0 1px rgba(255,92,51,.45);color:#fff}
-.fxp-row.on .ct{background:rgba(255,92,51,.28);color:#FFE1D6}
-@media(max-width:520px){
-  .fxp-body{font-size:11px;padding:6px 4px 8px}
-  .fxp-row{padding:6px 8px;gap:7px}
-  .fxp-row.l1{padding-left:16px}
-  .fxp-row.l2{padding-left:30px}
-}
-.cap{margin-top:14px;font-family:var(--ff-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:center}
-
-/* ============================================================
-   COMPATIBILIDADE
-   ============================================================ */
-.compat{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0A0C11}
-.compat-in{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;padding:20px 0}
-.compat-yes{display:flex;align-items:center;gap:12px}
-.pr-badge{width:40px;height:40px;border-radius:9px;background:linear-gradient(150deg,#2A0E5E,#4B1FA8);
-  display:grid;place-items:center;font-weight:800;color:#D6CCFF;font-size:14px;flex:none;box-shadow:0 0 0 1px rgba(160,140,255,.35)}
-.compat-yes b{display:block;font-size:14.5px}
-.compat-yes span{font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.compat-no{margin-left:auto;font-family:var(--ff-mono);font-size:11px;letter-spacing:.08em;color:#7A8093;text-transform:uppercase}
-.compat-no s{color:#565C6E}
-@media(max-width:760px){.compat-no{margin-left:0}}
-
-/* ============================================================
-   GRIDS / CARDS
-   ============================================================ */
-.grid{display:grid;gap:16px}
-.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
-
-.card{border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,#12141B,#0E1015);padding:24px;transition:border-color .2s}
-.card:hover{border-color:var(--line-2)}
-.card h3{margin-bottom:8px}
-.card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
-.card .num{font-family:var(--ff-display);font-size:34px;line-height:1;color:var(--flame);display:block;margin-bottom:8px}
-.card .file{font-family:var(--ff-mono);font-size:9.5px;letter-spacing:.06em;color:var(--muted);display:block}
-
-.pain{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-.pain:last-child{border-bottom:0}
-.pain .x-n{color:var(--flame);font-family:var(--ff-mono);font-size:13px;flex:none;margin-top:2px}
-.pain p{margin:0;font-size:15.5px}
-
-/* ============================================================
-   COMO FUNCIONA (3 passos)
-   ============================================================ */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);max-width:520px}}
-.step{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#0F1116}
-.step img{width:100%;aspect-ratio:720/670;object-fit:cover;border-bottom:1px solid var(--line);background:#141519}
-.step figcaption{padding:20px 22px 24px}
-.step .sn{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
-  background:linear-gradient(100deg,var(--flame),var(--flame-2));color:#140800;font-weight:800;font-size:13px;margin-bottom:12px}
-.step h3{margin-bottom:8px}
-.step p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
-
-/* ============================================================
-   SEM × COM O PACK
-   ============================================================ */
-.cmp{border:1px solid var(--line-d);border-radius:16px;overflow:hidden;background:var(--paper-2);margin-bottom:34px}
-.cmp-r{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.05fr) minmax(0,1.15fr);border-top:1px solid var(--line-d)}
-.cmp-r:first-child{border-top:0}
-.cmp-r > div{padding:16px 20px;font-size:14.5px;line-height:1.45}
-.cmp-h > div{font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#867B6A;padding:12px 20px;background:#E9E5DC}
-.cmp-r .o{font-weight:700;color:#0F1015}
-.cmp-r .sem{color:#6E7280}
-.cmp-r .com{color:#0F1015;background:rgba(224,62,20,.05)}
-.cmp-r .com b{color:var(--flame-d)}
-.cmp-r .sem::before{content:"✕  ";color:#9A9EA8;font-family:var(--ff-mono);font-size:12px}
-.cmp-r .com::before{content:"✓  ";color:var(--green-d);font-family:var(--ff-mono);font-size:12px}
-@media(max-width:760px){
-  .cmp-h{display:none}
-  .cmp-r{grid-template-columns:minmax(0,1fr)}
-  .cmp-r > div{padding:4px 18px}
-  .cmp-r .o{padding-top:16px}
-  .cmp-r .com{padding-bottom:16px;background:none}
-}
-
-/* ============================================================
-   CATÁLOGO (tudo que vem no pack)
-   ============================================================ */
-.cat-tools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:12px}
-.search{flex:1 1 320px;display:flex;align-items:center;gap:10px;padding:0 16px;border:1px solid var(--line-2);
-  border-radius:12px;background:#0B0D12;min-width:0}
-.search svg{flex:none;color:var(--muted)}
-.search input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--txt);font:inherit;font-size:15px;padding:14px 0;-webkit-appearance:none;appearance:none}
-.search input::placeholder{color:#6E7486}
-.search:focus-within{border-color:rgba(255,92,51,.6);box-shadow:0 0 0 3px rgba(255,92,51,.15)}
-.cat-nav{display:flex;flex-wrap:wrap;gap:8px}
-.cat-nav a{font-family:var(--ff-mono);font-size:11.5px;letter-spacing:.04em;text-decoration:none;padding:8px 12px;border-radius:100px;
-  border:1px solid var(--line);color:#C6CAD6;background:rgba(255,255,255,.03);white-space:nowrap}
-.cat-nav a b{color:var(--flame);font-weight:600;margin-left:7px}
-.cat-nav a:hover{border-color:var(--line-2);color:#fff}
-.busca-res{font-family:var(--ff-mono);font-size:12px;color:var(--muted);min-height:20px;margin:0 0 16px}
-.cat-nota{font-size:13px;color:var(--muted);margin:-18px 0 26px}
-
-.pk{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:30px;border:1px solid var(--line);border-radius:18px;
-  padding:30px;background:linear-gradient(180deg,#12141B,#0D0F14);margin-bottom:18px;scroll-margin-top:20px}
-@media(max-width:900px){.pk{grid-template-columns:minmax(0,1fr);padding:22px;gap:22px}}
-.pk-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin-bottom:12px}
-.pk-n{font-family:var(--ff-display);font-size:64px;line-height:.85;color:var(--flame)}
-.pk-tag{font-family:var(--ff-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.pk h3{font-size:clamp(24px,2.8vw,32px);margin-bottom:6px}
-.pk-file{font-family:var(--ff-mono);font-size:11px;color:#7A8093;margin:0 0 16px;letter-spacing:.03em}
-.pk-d{color:#C6CAD6;font-size:15.5px}
-.pk-dest{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-direction:column;gap:9px}
-.pk-dest li{display:flex;gap:10px;font-size:14.5px;color:#D5D9E3;line-height:1.45}
-.pk-dest li::before{content:"◆";color:var(--flame);font-size:9px;margin-top:6px;flex:none}
-.pk-dica{font-size:13.5px;color:var(--muted);border-left:2px solid var(--key);padding:2px 0 2px 12px;margin:0 0 16px}
-.pk-dica b{color:var(--key);font-weight:600}
-.pk-where{font-family:var(--ff-mono);font-size:11px;color:var(--muted);margin:0;line-height:1.6}
-.pk-where span{color:#C6CAD6}
-.pk-list{min-width:0}
-.pk-tree{position:relative;border:1px solid var(--line);border-radius:12px;background:#0A0B0F;padding:16px}
-.pk-tree.cut{max-height:430px;overflow:hidden}
-.pk-tree.cut::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#0A0B0F);pointer-events:none}
-.fold{margin-top:14px}
-.fold:first-child{margin-top:0}
-.fold .fold{margin-left:4px;padding-left:12px;border-left:1px solid var(--line)}
-.fold-h{display:flex;align-items:center;gap:8px;font-family:var(--ff-mono);font-size:11.5px;color:#AEB3C0;margin-bottom:9px;letter-spacing:.02em}
-.fold-h svg{flex:none;color:#7A8093}
-.fold-h em{font-style:normal;color:var(--muted);font-size:10.5px;padding:1px 7px;border-radius:100px;background:rgba(255,255,255,.05)}
-.fold.raiz > .fold-h{color:#fff;font-size:12px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
-.ch{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;line-height:1.3;padding:6px 10px;border-radius:7px;
-  background:#16181F;border:1px solid var(--line);color:#E3E6EE}
-.ch i{font-style:normal;font-family:var(--ff-mono);font-size:10px;color:var(--key)}
-.ch em{font-style:normal;font-family:var(--ff-mono);font-size:10px;color:var(--muted)}
-.ch.hit{border-color:rgba(255,92,51,.6);background:rgba(255,92,51,.12)}
-.x{display:none!important}
-.pk-more{margin-top:12px;width:100%;padding:12px;border-radius:10px;border:1px dashed var(--line-2);
-  font-family:var(--ff-mono);font-size:12px;color:#C6CAD6;letter-spacing:.04em}
-.pk-more:hover{border-color:var(--flame);color:#fff}
-
-/* ============================================================
-   AULAS / AUTOR / PROVAS / PRA QUEM É
-   ============================================================ */
-.bonus{border:1px solid rgba(255,216,77,.25);border-radius:var(--r);padding:24px;
-  background:linear-gradient(180deg,rgba(255,216,77,.07),rgba(255,216,77,.01));position:relative;overflow:hidden}
-.bonus .rib{position:absolute;top:14px;right:-34px;transform:rotate(38deg);background:var(--key);color:#181200;z-index:2;
-  font-family:var(--ff-mono);font-size:9.5px;letter-spacing:.16em;padding:4px 40px;font-weight:600}
-.bonus .thumb{display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 18px;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
-.bonus .aula{font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--key);margin-bottom:10px}
-.bonus p{color:var(--muted);font-size:14.5px;margin:0}
-.bonus .val{margin-top:14px;font-family:var(--ff-mono);font-size:11.5px;color:var(--muted)}
-.bonus .val b{color:var(--green)}
-
-.autor{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:48px;align-items:center}
-@media(max-width:860px){.autor{grid-template-columns:minmax(0,1fr);gap:28px}}
-.autor-foto{width:100%;max-width:380px;aspect-ratio:545/770;object-fit:cover;border-radius:18px;border:1px solid var(--line-2);box-shadow:0 40px 90px -50px #000}
-@media(max-width:860px){.autor-foto{max-width:300px}}
-.nums{margin-top:26px}
-.nums .card{text-align:center;padding:20px}
-
-.mural{columns:3;column-gap:14px;margin-top:30px}
-.mural:empty{display:none}
-@media(max-width:900px){.mural{columns:2}}
-@media(max-width:520px){.mural{columns:1}}
-.mural figure{margin:0 0 14px;break-inside:avoid;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0F1116}
-.quote{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#0F1116;break-inside:avoid;margin:0 0 14px}
-.quote p{font-size:15px;margin:0 0 14px;color:#D5D9E3}
-.quote figcaption{display:flex;align-items:center;gap:10px}
-.quote .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--flame),var(--violet));flex:none}
-.quote b{font-size:13.5px;display:block;line-height:1.2}
-.quote span{font-family:var(--ff-mono);font-size:10.5px;color:var(--muted);letter-spacing:.06em}
-
-.forwho{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-@media(max-width:760px){.forwho{grid-template-columns:minmax(0,1fr)}}
-.fw{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:#0F1116}
-.fw h3{font-size:20px}
-.fw ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:11px}
-.fw li{display:flex;gap:10px;font-size:14.5px;color:#C6CAD6;line-height:1.45}
-.fw li i{font-style:normal;flex:none;font-family:var(--ff-mono);font-size:13px}
-.fw--yes li i{color:var(--green)}
-.fw--no{background:#0C0D11}
-.fw--no li{color:var(--muted)}
-.fw--no li i{color:#6B7183}
-
-/* ============================================================
-   OFERTA / FAQ / RODAPÉ
-   ============================================================ */
-.offer{border:1px solid rgba(255,92,51,.35);border-radius:20px;overflow:hidden;
-  background:radial-gradient(90% 120% at 50% 0%,rgba(255,92,51,.14),transparent 60%),#0E1015;
-  box-shadow:0 40px 100px -60px var(--flame)}
-.offer-in{padding:38px;display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
-@media(max-width:860px){.offer-in{grid-template-columns:minmax(0,1fr);padding:26px}}
-.incl{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
-.incl li{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;color:#D5D9E3}
-.incl li i{font-style:normal;color:var(--flame);flex:none;font-family:var(--ff-mono);font-size:12px;margin-top:3px}
-.price-box{text-align:center;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;background:#0B0D12}
-.price-old{font-family:var(--ff-mono);font-size:12.5px;color:var(--muted)}
-.price-old s{color:#6B7183}
-.price{font-family:var(--ff-display);font-size:60px;line-height:.9;margin:6px 0 2px}
-.price small{font-size:22px;vertical-align:top;margin-right:2px}
-.price-alt{font-family:var(--ff-mono);font-size:12px;color:var(--muted);margin-bottom:20px}
-.seal{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);text-align:left}
-.seal .ic{width:42px;height:42px;border-radius:50%;border:1px dashed rgba(61,220,151,.5);color:var(--green);
-  display:grid;place-items:center;font-family:var(--ff-mono);font-size:11px;flex:none}
-.seal b{display:block;font-size:13px}
-.seal span{font-size:11.5px;color:var(--muted);line-height:1.4;display:block}
-
-.faq{border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;position:relative;font-weight:700;font-size:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--flame);font-family:var(--ff-mono);font-size:20px}
-.faq details[open] summary::after{content:"−"}
-.faq p{color:var(--muted);font-size:14.5px;padding-bottom:20px;margin:0;max-width:72ch}
-
-footer{border-top:1px solid var(--line);padding:40px 0 110px;color:var(--muted);font-size:13px}
-footer a{color:var(--txt)}
-.footer-in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
-.disc{flex-basis:100%;margin:4px 0 0;font-size:11.5px;line-height:1.55;color:#6B7183;max-width:86ch}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(10,11,15,.94);backdrop-filter:blur(12px);
-  border-top:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:14px;
-  transform:translateY(120%);transition:transform .3s cubic-bezier(.16,1,.3,1)}
-.sticky.on{transform:none}
-.sticky .p b{font-family:var(--ff-display);font-size:24px;display:block;line-height:1;color:var(--txt)}
-.sticky .p > span{font-family:var(--ff-mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
-.sticky .btn{margin-left:auto;flex:none}
-
-.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.16,1,.3,1)}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-/* ============================================================
-   SEÇÕES CLARAS (off-white)
-   ============================================================ */
-.paper{background:var(--paper);color:var(--txt-d)}
-.paper .kicker{color:#867B6A}
-.paper .kicker::before{color:var(--flame-d)}
-.paper h2,.paper h3{color:#0F1015}
-.paper .lead{color:#40434D}
-.paper .hl{color:var(--flame-d)}
-.paper .muted{color:var(--muted-d)}
-
-.paper .card{background:var(--paper-2);border-color:var(--line-d);box-shadow:0 1px 2px rgba(24,20,14,.05)}
-.paper .card:hover{border-color:rgba(24,20,14,.28)}
-.paper .card p{color:#585C68}
-.paper .card .num{color:var(--flame-d)}
-
-.paper .bonus{background:linear-gradient(180deg,#FFF6DC,#FFFEFA);border-color:rgba(168,123,0,.28)}
-.paper .bonus .aula{color:var(--key-d)}
-.paper .bonus .rib{background:var(--key-d);color:#FFF8E1}
-.paper .bonus p{color:#585C68}
-.paper .bonus .val{color:#7A7E8A}
-.paper .bonus .val b{color:var(--green-d)}
-.paper .bonus .thumb{border-color:var(--line-d)}
-
-.paper .fw{background:var(--paper-2);border-color:var(--line-d)}
-.paper .fw--no{background:#E9E5DC}
-.paper .fw li{color:#40434D}
-.paper .fw--yes li i{color:var(--green-d)}
-.paper .fw--no li{color:#6E7280}
-.paper .fw--no li i{color:#9A9EA8}
-
-.paper .pain{border-color:var(--line-d)}
-.paper .pain .x-n{color:var(--flame-d)}
-.paper .btn--ghost{border-color:rgba(24,20,14,.24);color:var(--txt-d);background:rgba(24,20,14,.03)}
-.paper .btn--ghost:hover{background:rgba(24,20,14,.07)}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<link rel="stylesheet" href="css/site.css?v=9">
 </head>
 <body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="i-fold" viewBox="0 0 13 11"><path d="M1 2.2C1 1.5 1.5 1 2.2 1h2.6l1.3 1.4h4.7c.7 0 1.2.5 1.2 1.2v5.2c0 .7-.5 1.2-1.2 1.2H2.2C1.5 10 1 9.5 1 8.8V2.2Z" fill="none" stroke="currentColor" stroke-width="1.1"/></symbol>
-  <symbol id="i-pre" viewBox="0 0 12 12"><path d="M1 3h10M1 6h10M1 9h10" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="4" cy="3" r="1.4" fill="currentColor"/><circle cx="8" cy="6" r="1.4" fill="currentColor"/><circle cx="5" cy="9" r="1.4" fill="currentColor"/></symbol>
-  <symbol id="i-busca" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <defs>
+    <symbol id="i-mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#9b5cff"/><circle cx="32" cy="32" r="22.5" fill="none" stroke="#fff" stroke-width="4"/><g fill="#fff"><rect x="23" y="20.5" width="6" height="6"/><rect x="35" y="20.5" width="6" height="6"/><rect x="17" y="26.5" width="6" height="6"/><rect x="29" y="26.5" width="6" height="6"/><rect x="41" y="26.5" width="6" height="6"/></g><path d="M 15.5 36.4 A 18 18 0 0 0 48.5 36.4" fill="none" stroke="#fff" stroke-width="4"/></symbol>
+    <symbol id="i-fold" viewBox="0 0 13 11"><path d="M1 2.2C1 1.5 1.5 1 2.2 1h2.6l1.3 1.4h4.7c.7 0 1.2.5 1.2 1.2v5.2c0 .7-.5 1.2-1.2 1.2H2.2C1.5 10 1 9.5 1 8.8V2.2Z" fill="none" stroke="currentColor" stroke-width="1.1"/></symbol>
+    <symbol id="i-pre" viewBox="0 0 12 12"><path d="M1 3h10M1 6h10M1 9h10" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="4" cy="3" r="1.4" fill="currentColor"/><circle cx="8" cy="6" r="1.4" fill="currentColor"/><circle cx="5" cy="9" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-busca" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-text" viewBox="0 0 20 20"><path d="M4 5.5V4h12v1.5M10 4v12M7.5 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-image" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="7.5" cy="8.3" r="1.5" fill="currentColor"/><path d="m3.5 14 4-3.5 3 2.5 2.5-2 3.5 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 20 20"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="7" width="6" height="6" rx="1" fill="currentColor"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 20 20"><rect x="7.3" y="3" width="5.4" height="9" rx="2.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 9.5a5 5 0 0 0 10 0M10 14.5V17M7.5 17h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 20 20"><path d="M11 2.5 4.5 11h4.5l-1 6.5L15.5 9H11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-click" viewBox="0 0 20 20"><path d="M7 3.5v9l2.3-2.1 1.9 4.4 2-.9-1.9-4.3 3.1-.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 20 20"><rect x="4" y="4.5" width="12" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 15.5h15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 9.5C8 19.2 5 15.5 5 11V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
 </svg>
 
-<!-- ══════════════ 1. HERO ══════════════ -->
-<header class="hero" id="topo">
-  <div class="wrap hero-in">
-    <a class="brand" href="#topo">CHAMA<b>PACK</b></a>
+<header class="nav" id="nav">
+  <a class="brand" href="#topo" aria-label="CHAMAPACK, início"><svg><use href="#i-mark"/></svg><span>CHAMAPACK</span></a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#como">Como funciona</a>
+    <a href="#dentro">Os presets</a>
+    <a href="#oferta">Preço</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-fire btn-sm" href="#oferta">Quero o pack</a>
+</header>
 
-    <div class="badge"><span class="pr">Pr</span> 5 arquivos .prfpset · só Premiere Pro</div>
-    <h1>
-      <span>346 presets</span>
-      <span class="l2">pro seu corte</span>
-      <span>não ficar parado.</span>
+<main id="topo">
+
+<!-- ============ HERÓI (preta) ============ -->
+<section class="lamina lamina-preta hero" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"><div class="leak leak-1"></div><div class="leak leak-2"></div><div class="hero-shade"></div></div>
+  <div class="hero-inner">
+    <p class="eyebrow"><span class="pr">Pr</span>5 arquivos .prfpset · só Premiere Pro</p>
+    <h1 id="hero-title" class="title title-hero">
+      <span class="line">346 presets</span>
+      <span class="line">pro seu corte</span>
+      <span class="tape">não ficar parado</span>
     </h1>
-    <p class="lead">
-      Texto, PNG, efeitos, movimento de câmera e tratamento de áudio.
-      Você importa uma vez e daí é só arrastar em cima do clipe — <b>sem keyframe na mão, sem After Effects, sem plugin</b>.
-    </p>
-
-    <div class="hero-stats">
-      <div class="stat"><b>346</b><span>presets</span></div>
-      <div class="stat"><b>5</b><span>packs .prfpset</span></div>
-      <div class="stat"><b>2</b><span>aulas inclusas</span></div>
+    <p class="hero-lead">Texto, PNG, efeitos, movimento de câmera e tratamento de áudio. Você importa uma vez e daí é só arrastar em cima do clipe — <b>sem keyframe na mão, sem After Effects, sem plugin</b>.</p>
+    <div class="hero-cta">
+      <a class="btn btn-fire" href="#oferta">Quero o pack</a>
+      <a class="btn btn-ghost" href="#dentro">Ver tudo que vem dentro</a>
     </div>
+    <p class="hero-sub">Acesso imediato · Compra segura na Hotmart · 7 dias de garantia</p>
 
     <div class="fxp-wrap">
       <div class="fxp" role="group" aria-label="As 5 pastas do CHAMAPACK no painel Efeitos do Premiere">
@@ -481,151 +83,98 @@ footer a{color:var(--txt)}
           <a class="fxp-row l1" href="#pk-audio"><span class="tw">▸</span><svg width="13" height="11" aria-hidden="true"><use href="#i-fold"/></svg><span class="nm">CHAMANOEDIT PRO - PRO AUDIO</span><span class="ct">14</span></a>
         </div>
       </div>
-      <div class="cap">é assim que o pack aparece no seu Premiere · toca numa pasta pra ver tudo que tem nela</div>
-    </div>
-
-    <div class="hero-cta">
-      <a class="btn btn--buy" href="#oferta">Quero o pack</a>
-      <a class="btn btn--ghost" href="#dentro">Ver tudo que vem dentro</a>
-    </div>
-    <div class="btn-sub">Acesso imediato · Compra segura na Hotmart · 7 dias de garantia</div>
-  </div>
-</header>
-
-<!-- ══════════════ COMPATIBILIDADE ══════════════ -->
-<section class="compat">
-  <div class="wrap compat-in">
-    <div class="compat-yes">
-      <div class="pr-badge">Pr</div>
-      <div>
-        <b>Feito pro Adobe Premiere Pro</b>
-        <span>Windows e Mac · 5 arquivos .prfpset + manual em PDF</span>
-      </div>
-    </div>
-    <div class="compat-no">Não funciona em <s>CapCut</s> <s>DaVinci</s> <s>Final Cut</s> <s>VN</s> — é preset nativo de Premiere.</div>
-  </div>
-</section>
-
-<!-- ══════════════ DOR ══════════════ -->
-<section class="sec paper">
-  <div class="wrap grid g2 rv" style="align-items:center;gap:44px">
-    <div>
-      <p class="kicker">o que trava seu corte</p>
-      <h2>O vídeo não é ruim.<br>Ele só está <span class="hl">parado</span>.</h2>
-      <p class="lead">A edição tá certa, o corte tá no tempo, a fala é boa — e mesmo assim o vídeo não segura ninguém. O que falta quase sempre é a mesma coisa: movimento.</p>
-      <div class="cta-sec"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
-    </div>
-    <div>
-      <div class="pain"><span class="x-n">01</span><p>Você passa 40 minutos fazendo keyframe de uma legenda que devia levar 5 segundos.</p></div>
-      <div class="pain"><span class="x-n">02</span><p>Copia e cola atributos do clipe anterior e o movimento nunca fica igual duas vezes.</p></div>
-      <div class="pain"><span class="x-n">03</span><p>Baixa preset solto da internet e metade dá erro de versão ou usa efeito que você não tem.</p></div>
-      <div class="pain"><span class="x-n">04</span><p>O áudio da fala continua com cara de gravação caseira, por melhor que esteja a imagem.</p></div>
+      <p class="fxp-cap">É assim que o pack aparece no seu Premiere. Toca numa pasta pra ver tudo que tem nela.</p>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ COMO FUNCIONA ══════════════ -->
-<section class="sec" id="como">
+<div class="tira" data-tira="a" aria-hidden="true"></div>
+
+<!-- ============ DOR (branca) ============ -->
+<section class="lamina lamina-branca" aria-labelledby="t-dor">
   <div class="wrap">
-    <div class="head rv">
-      <p class="kicker">a facilidade</p>
-      <h2>Importa uma vez.<br>Depois é <span class="hl">arrastar</span>.</h2>
-      <p class="lead">Nada de keyframe na mão, nada de copiar e colar atributos. O preset já vem com o movimento pronto: você só escolhe onde ele entra.</p>
+    <h2 id="t-dor" class="title reveal"><span class="line">O vídeo não é ruim.</span><span class="tape">Ele só está parado</span></h2>
+    <p class="sub reveal">A edição tá certa, o corte tá no tempo, a fala é boa — e mesmo assim o vídeo não segura ninguém. O que falta quase sempre é a mesma coisa: <b>movimento</b>.</p>
+    <div class="dores">
+      <div class="dor ilha reveal"><b>01</b><p>Você passa 40 minutos fazendo keyframe de uma legenda que devia levar 5 segundos.</p></div>
+      <div class="dor ilha reveal"><b>02</b><p>Copia e cola atributos do clipe anterior e o movimento nunca fica igual duas vezes.</p></div>
+      <div class="dor ilha reveal"><b>03</b><p>Baixa preset solto da internet e metade dá erro de versão ou usa efeito que você não tem.</p></div>
+      <div class="dor ilha reveal"><b>04</b><p>O áudio da fala continua com cara de gravação caseira, por melhor que esteja a imagem.</p></div>
     </div>
-    <div class="steps rv">
-      <figure class="step">
+    <div class="cta reveal"><a class="btn btn-dark" href="#oferta">Quero o pack</a></div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA (roxa) ============ -->
+<section class="lamina lamina-roxa" id="como" aria-labelledby="t-como">
+  <div class="wrap">
+    <h2 id="t-como" class="title reveal"><span class="line">Importa uma vez.</span><span class="tape">Depois é arrastar</span></h2>
+    <p class="sub reveal">Nada de keyframe na mão, nada de copiar e colar atributos. O preset já vem com o movimento pronto: você só escolhe onde ele entra.</p>
+    <div class="steps">
+      <figure class="step ilha reveal">
         <img src="../assets/pack/passo-1-importar.jpg" alt="Painel Efeitos com o menu Importar predefinições aberto" loading="lazy">
-        <figcaption><span class="sn">1</span><h3>Importa os 5 arquivos</h3>
-          <p>No painel Efeitos, clique com o botão direito em Predefinições (Presets) e escolha Importar predefinições. É uma vez só: os packs ficam no seu Premiere pra todo projeto.</p></figcaption>
+        <figcaption><span class="sn">1</span><h3>Importa os 5 arquivos</h3><p>No painel Efeitos, clique com o botão direito em Predefinições (Presets) e escolha Importar predefinições. É uma vez só: os packs ficam no seu Premiere pra todo projeto.</p></figcaption>
       </figure>
-      <figure class="step">
+      <figure class="step ilha reveal">
         <img src="../assets/pack/passo-2-arrastar.jpg" alt="Preset Camera Zoom In sendo arrastado para um clipe de vídeo" loading="lazy">
-        <figcaption><span class="sn">2</span><h3>Arrasta no clipe</h3>
-          <p>Abre a pasta do pack e solta o preset em cima do texto, do PNG, do vídeo ou do áudio. O movimento já vem pronto.</p></figcaption>
+        <figcaption><span class="sn">2</span><h3>Arrasta no clipe</h3><p>Abre a pasta do pack e solta o preset em cima do texto, do PNG, do vídeo ou do áudio. O movimento já vem pronto.</p></figcaption>
       </figure>
-      <figure class="step">
+      <figure class="step ilha reveal">
         <img src="../assets/pack/passo-3-ajustar.jpg" alt="Painel Controles de efeitos com os valores do preset" loading="lazy">
-        <figcaption><span class="sn">3</span><h3>Ajusta se quiser</h3>
-          <p>Tudo que o preset aplicou aparece no painel Controles de efeitos. Mudou o valor, mudou o movimento.</p></figcaption>
+        <figcaption><span class="sn">3</span><h3>Ajusta se quiser</h3><p>Tudo que o preset aplicou aparece no painel Controles de efeitos. Mudou o valor, mudou o movimento.</p></figcaption>
       </figure>
     </div>
-    <div class="cta-sec rv"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
+    <dl class="specs reveal">
+      <div><dt>Feito pro</dt><dd>Adobe Premiere Pro, Windows e Mac</dd></div>
+      <div><dt>Você recebe</dt><dd>5 arquivos .prfpset + manual em PDF</dd></div>
+      <div><dt>Plugin externo</dt><dd>Nenhum: só efeitos nativos</dd></div>
+      <div><dt>Não abre no</dt><dd><s>CapCut</s> <s>DaVinci</s> <s>Final Cut</s> <s>VN</s></dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- ══════════════ SEM × COM ══════════════ -->
-<section class="sec paper" id="muda">
+<!-- ============ SEM × COM (preta) ============ -->
+<section class="lamina lamina-preta" id="muda" aria-labelledby="t-muda">
   <div class="wrap">
-    <div class="head rv">
-      <p class="kicker">o que muda no seu dia</p>
-      <h2>O mesmo efeito.<br>Sem o <span class="hl">trabalho braçal</span>.</h2>
-      <p class="lead">Coisas que todo editor de corte faz toda semana, do jeito de sempre e com o pack.</p>
-    </div>
-    <div class="cmp rv" id="cmp"></div>
-    <div class="grid g3 rv" id="facil"></div>
-    <div class="cta-sec rv"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
+    <h2 id="t-muda" class="title reveal"><span class="line">O mesmo efeito.</span><span class="tape">Sem trabalho braçal</span></h2>
+    <p class="sub reveal">Coisas que todo editor de corte faz toda semana, do jeito de sempre e com o pack.</p>
+    <div class="cmp reveal" id="cmp"></div>
+    <div class="facil" id="facil"></div>
+    <div class="cta reveal"><a class="btn btn-fire" href="#oferta">Quero o pack</a></div>
   </div>
 </section>
 
-<!-- ══════════════ TUDO QUE VEM NO PACK ══════════════ -->
-<section class="sec alt" id="dentro">
+<div class="tira tira-x" data-tira="b" aria-hidden="true"></div>
+
+<!-- ============ OS 346 PRESETS (branca) ============ -->
+<section class="lamina lamina-branca" id="dentro" aria-labelledby="t-dentro">
   <div class="wrap">
-    <div class="head rv">
-      <p class="kicker">tudo que vem no pack</p>
-      <h2>346 presets.<br>Aqui está <span class="hl">cada um</span>.</h2>
-      <p class="lead">São 5 arquivos .prfpset, e cada um vira uma pasta no painel Efeitos do Premiere. Abaixo, o que tem em cada pasta, do jeito que você vai ver lá.</p>
-    </div>
-    <p class="cat-nota">Pra ler mais fácil, tiramos o “CHAMANOEDIT -” que vem na frente de boa parte dos nomes.</p>
-    <div class="cat-tools">
-      <label class="search"><svg width="16" height="16" aria-hidden="true"><use href="#i-busca"/></svg>
+    <h2 id="t-dentro" class="title reveal"><span class="line">346 presets.</span><span class="tape">Aqui está cada um</span></h2>
+    <p class="sub reveal">São 5 arquivos .prfpset, e cada um vira uma pasta no painel Efeitos do Premiere. Abaixo, o que tem em cada pasta, do jeito que você vai ver lá.</p>
+    <div class="cat-tools reveal">
+      <label class="search"><svg width="18" height="18" aria-hidden="true"><use href="#i-busca"/></svg>
         <input id="busca" type="search" placeholder="Busque: zoom, pop, shake, voz…" autocomplete="off" aria-label="Procurar um preset no pack"></label>
-      <nav class="cat-nav" id="catNav" aria-label="Packs"></nav>
+      <div class="cat-nav" id="catNav" role="tablist" aria-label="Pastas do pack"></div>
     </div>
+    <p class="nota">Pra ler mais fácil, tiramos o “CHAMANOEDIT -” que vem na frente de boa parte dos nomes.</p>
     <p class="busca-res" id="buscaRes" aria-live="polite"></p>
-    <div id="catalogo"></div>
-    <div class="cta-sec"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
   </div>
+  <div class="deck reveal" id="catalogo" tabindex="0" aria-label="As 5 pastas do pack. Arraste ou use as setas para passar"></div>
+  <div class="wrap deck-nav">
+    <button class="round" type="button" data-step="-1" aria-label="Pasta anterior"><svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+    <div class="dots" aria-hidden="true"></div>
+    <button class="round" type="button" data-step="1" aria-label="Próxima pasta"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+  <div class="wrap cta"><a class="btn btn-dark" href="#oferta">Quero o pack</a></div>
 </section>
 
-<!-- ══════════════ AULAS ══════════════ -->
-<section class="sec paper" id="aulas">
+<!-- ============ PRA QUEM É (roxa) ============ -->
+<section class="lamina lamina-roxa" aria-labelledby="t-quem">
   <div class="wrap">
-    <div class="head rv">
-      <p class="kicker">incluso sem custo</p>
-      <h2>Você não recebe só<br>a pasta. Recebe as <span class="hl">aulas</span>.</h2>
-      <p class="lead">Pack sem aula vira arquivo parado no HD. Por isso o acesso vem com duas aulas curtas, direto ao ponto: instalar e usar. Um minuto cada, mais o manual em PDF.</p>
-    </div>
-    <div class="grid g3 rv" id="aulasGrid"></div>
-    <div class="cta-sec rv"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
-  </div>
-</section>
-
-<!-- ══════════════ QUEM FEZ ══════════════ -->
-<section class="sec">
-  <div class="wrap">
-    <div class="autor rv">
-      <img class="autor-foto" src="../assets/guilherme.jpg" alt="Guilherme Guisolfi, o @chamadegui" loading="lazy">
-      <div>
-        <p class="kicker">quem está por trás</p>
-        <h2>Feito por quem<br>edita todo dia.</h2>
-        <p class="lead">O CHAMAPACK foi montado pelo Guilherme Guisolfi, o <a href="https://instagram.com/chamadegui" target="_blank" rel="noopener" class="hl" style="text-decoration:none">@chamadegui</a>, editor com mais de 100 milhões de visualizações editadas.</p>
-        <div class="grid g2 nums" id="numeros"></div>
-        <div class="cta-sec"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
-      </div>
-    </div>
-    <div class="mural" id="mural"></div>
-  </div>
-</section>
-
-<!-- ══════════════ PARA QUEM É ══════════════ -->
-<section class="sec paper">
-  <div class="wrap">
-    <div class="rv" style="max-width:66ch;margin-bottom:30px">
-      <p class="kicker">honestidade antes do checkout</p>
-      <h2>Pra quem é<br>e pra quem não é.</h2>
-    </div>
-    <div class="forwho rv">
-      <div class="fw fw--yes">
+    <h2 id="t-quem" class="title reveal"><span class="line">Pra quem é</span><span class="tape">e pra quem não é</span></h2>
+    <p class="sub reveal">Honestidade antes do checkout.</p>
+    <div class="forwho">
+      <div class="fw fw-yes ilha reveal">
         <h3>É pra você se…</h3>
         <ul>
           <li><i>✓</i> Edita cortes, Reels, Shorts ou TikTok no Premiere Pro.</li>
@@ -635,7 +184,7 @@ footer a{color:var(--txt)}
           <li><i>✓</i> Quer o áudio da fala tratado sem aprender mixagem.</li>
         </ul>
       </div>
-      <div class="fw fw--no">
+      <div class="fw fw-no ilha reveal">
         <h3>Não é pra você se…</h3>
         <ul>
           <li><i>✕</i> Você edita no CapCut, DaVinci, Final Cut ou VN — não vai abrir.</li>
@@ -645,82 +194,85 @@ footer a{color:var(--txt)}
         </ul>
       </div>
     </div>
-    <div class="cta-sec rv"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
   </div>
 </section>
 
-<!-- ══════════════ OFERTA ══════════════ -->
-<section class="sec alt" id="oferta">
+<div class="tira" data-tira="c" aria-hidden="true"></div>
+
+<!-- ============ OFERTA (preta) ============ -->
+<section class="lamina lamina-preta" id="oferta" aria-labelledby="t-oferta">
   <div class="wrap">
-    <div class="head rv">
-      <p class="kicker">a oferta</p>
-      <h2>Leva as cinco pastas<br>+ as duas aulas.</h2>
-    </div>
-    <div class="offer rv">
-      <div class="offer-in">
-        <div>
-          <h3 style="font-size:26px">Pack completo CHAMAPACK</h3>
-          <ul class="incl" id="inclui"></ul>
-        </div>
-        <div class="price-box">
-          <div class="price-old" id="priceOldRow" hidden>de <s id="priceOld"></s></div>
-          <div class="price"><small>R$</small><span id="priceNow">197</span></div>
-          <div class="price-alt" id="priceAlt">ou 10x de R$ 19,70</div>
-          <a class="btn btn--buy btn--full" href="#" data-buy>Comprar agora</a>
-          <div class="btn-sub">Pagamento seguro Hotmart · acesso imediato</div>
-          <div class="seal">
-            <div class="ic">7d</div>
-            <div><b>Garantia incondicional</b><span>Importou, testou e não curtiu? Devolve 100% do valor em até 7 dias, sem pergunta.</span></div>
-          </div>
-        </div>
+    <h2 id="t-oferta" class="title reveal"><span class="line">Cinco pastas.</span><span class="tape">346 presets.</span></h2>
+    <div class="price-stage">
+      <span class="sticker s1" aria-hidden="true"><svg><use href="#i-text"/></svg></span>
+      <span class="sticker s2" aria-hidden="true"><svg><use href="#i-image"/></svg></span>
+      <span class="sticker s3" aria-hidden="true"><svg><use href="#i-zoom"/></svg></span>
+      <span class="sticker s4" aria-hidden="true"><svg><use href="#i-mic"/></svg></span>
+      <span class="sticker s5" aria-hidden="true"><svg><use href="#i-bolt"/></svg></span>
+      <span class="sticker s6" aria-hidden="true"><svg><use href="#i-click"/></svg></span>
+      <div class="price-card reveal">
+        <p class="pc-name"><svg><use href="#i-mark"/></svg>CHAMAPACK</p>
+        <p class="pc-old" id="priceOldRow" hidden>de <s id="priceOld"></s></p>
+        <p class="pc-price"><small id="parcN">10x R$</small><span id="parcVal">17,67</span></p>
+        <p class="pc-alt">ou R$ <span id="priceNow">147</span> à vista</p>
+        <p class="pc-note">pagamento único · acesso imediato</p>
+        <a class="btn btn-fire btn-wide" href="#" data-buy>Comprar agora</a>
+        <p class="pc-safe">Compra segura pela Hotmart</p>
+        <p class="pc-rule"><span>O que vem</span></p>
+        <ul class="incl" id="inclui"></ul>
+        <p class="guarantee"><svg><use href="#i-shield"/></svg><span><strong>7 dias de garantia incondicional.</strong> Importou, testou e não curtiu? Devolve 100% do valor, sem pergunta.</span></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ FAQ ══════════════ -->
-<section class="sec">
+<!-- ============ DÚVIDAS (branca) ============ -->
+<section class="lamina lamina-branca" id="duvidas" aria-labelledby="t-faq">
   <div class="wrap">
-    <div class="rv" style="max-width:66ch;margin-bottom:24px">
-      <p class="kicker">dúvidas</p>
-      <h2>Antes que você pergunte.</h2>
+    <h2 id="t-faq" class="title reveal"><span class="line">Antes que</span><span class="tape">você pergunte</span></h2>
+    <div class="faq reveal" id="faq"></div>
+    <div class="end reveal">
+      <p class="end-line">Bora dar movimento pro seu corte?</p>
+      <a class="btn btn-dark" href="#oferta">Quero o pack</a>
     </div>
-    <div class="faq rv" id="faq"></div>
-    <div class="cta-sec rv"><a class="btn btn--buy" href="#oferta">Quero o pack</a></div>
   </div>
 </section>
+</main>
 
-<footer>
-  <div class="wrap footer-in">
-    <div>© <span id="ano"></span> CHAMAPACK · por <a href="https://instagram.com/chamadegui" target="_blank" rel="noopener">@chamadegui</a></div>
-    <div><a href="https://chamanoedit.com" target="_blank" rel="noopener">chamanoedit.com</a> · <a href="#" id="waLink" target="_blank" rel="noopener">Suporte no WhatsApp</a></div>
-    <p class="disc">Ferramenta de apoio ao seu processo criativo, sem promessa de desempenho ou de viralização. Adobe e Premiere Pro são marcas registradas da Adobe; o CHAMAPACK não tem vínculo com a Adobe.</p>
+<footer class="foot">
+  <p class="foot-word" aria-hidden="true">CHAMAPACK</p>
+  <div class="wrap foot-row">
+    <span>© <span id="ano"></span> CHAMAPACK · por <a href="https://instagram.com/chamadegui" target="_blank" rel="noopener">@chamadegui</a></span>
+    <span><a href="https://chamanoedit.com" target="_blank" rel="noopener">chamanoedit.com</a> · <a href="#" id="waLink" target="_blank" rel="noopener">Suporte no WhatsApp</a></span>
   </div>
+  <p class="wrap foot-disc">Ferramenta de apoio ao seu processo criativo, sem promessa de desempenho ou de viralização. Adobe e Premiere Pro são marcas registradas da Adobe; o CHAMAPACK não tem vínculo com a Adobe.</p>
 </footer>
 
 <div class="sticky" id="sticky">
-  <div class="p"><b>R$ <span class="sp-now">197</span></b><span>346 presets + 2 aulas</span></div>
-  <a class="btn btn--buy btn--sm" href="#oferta">Quero o pack</a>
+  <div class="p"><b class="sp-parc">10x R$ 17,67</b><span>ou R$ <span class="sp-now">147</span> à vista</span></div>
+  <a class="btn btn-fire btn-sm" href="#oferta">Quero o pack</a>
 </div>
 
 <script>
+document.documentElement.classList.add("js");
 /* ============================================================
    CONFIG — mexa só aqui
    ============================================================ */
 const CONFIG = {
-  CHECKOUT: "https://pay.hotmart.com/K103405939L?bid=1796223669364",
+  CHECKOUT: "https://pay.hotmart.com/K103405939L",
   SCK: "LP_PACK",
   WHATSAPP: "5555996343191",
 
   /* preço "de" riscado: só preencha se esse preço foi praticado de verdade. Vazio = não mostra */
   PRICE_OLD: "",
-  PRICE_NOW: "197",
-  PRICE_ALT: "ou 10x de R$ 19,70",
+  PRICE_NOW: "147",                 /* à vista */
+  /* parcelado, do jeito que a Hotmart mostra. Aparece primeiro, o à vista vem depois */
+  PARC_N: "10",
+  PARC_VAL: "17,67",
 
   PIXEL: "875251385570429",
 
   ASSETS: "../assets/pack/",
-  /* prints de quem usa o pack, em assets/pack/ (ex.: ["prova-01.jpg","prova-02.jpg"]). Vazio = não mostra */
   PROVAS: []
 };
 
@@ -793,35 +345,16 @@ const FACIL = [
   { n:"∞", t:"Projetos ilimitados", d:"Importou uma vez, fica no seu Premiere pra todo projeto novo, seu ou de cliente." }
 ];
 
-/* as aulas reais da área de membros (hotmart.com/club/chamapack, módulo "Comece aqui") */
-const AULAS = [
-  { n:"Aula 01 · 1 min", t:"Instalar os presets", img:"aula-01.jpg", alt:"Cena da aula 1: importando o preset no painel Efeitos",
-    d:"Do .zip até as 5 pastas aparecendo no painel Efeitos: como importar cada .prfpset, onde os presets aparecem e o que fazer se não aparecerem. Vale pro Premiere em português e em inglês." },
-  { n:"Aula 02 · 1 min", t:"Usar os presets", img:"aula-02.jpg", alt:"Cena da aula 2: arrastando o preset para o clipe",
-    d:"O que tem em cada um dos 5 packs, como arrastar o preset pro clipe (os de áudio vão no clipe de áudio) e onde ajustar tudo no painel Controles de efeitos." },
-  { n:"Material de apoio", t:"Manual em PDF", img:"manual.jpg", alt:"Primeira página do manual de instalação em PDF",
-    d:"O mesmo passo a passo da instalação em PDF, pra deixar aberto do lado do Premiere enquanto você importa." }
-];
-
-const NUMEROS = [
-  { n:"346", l:"presets no pack" },
-  { n:"+100Mi", l:"views editadas" },
-  { n:"5", l:"packs .prfpset" },
-  { n:"7 dias", l:"de garantia" }
-];
-
-/* depoimentos REAIS de quem usa o pack: { txt:"...", n:"@perfil", r:"o que a pessoa faz" }. Vazio = não mostra */
-const DEPOS = [];
 
 const FAQ = [
   ["Funciona em qual versão do Premiere?","Nas versões atuais do Premiere Pro, no Windows e no Mac. Em versões muito antigas alguns presets podem não abrir — nesse caso a garantia de 7 dias cobre você."],
   ["Funciona no Premiere em inglês?","Funciona. Os presets usam os efeitos nativos do Premiere, que são os mesmos nas duas línguas. No Premiere em inglês a pasta se chama Presets e o comando é Import Presets."],
   ["Funciona no CapCut, DaVinci ou Final Cut?","Não. São arquivos .prfpset, o formato de predefinição do Premiere Pro, montados com efeitos nativos dele. Fora do Premiere não abrem. Preferimos ser diretos aqui do que você descobrir depois da compra."],
-  ["Como eu instalo?","Você recebe um .zip com os 5 arquivos .prfpset e o manual em PDF. No Premiere, abra o painel Efeitos, clique com o botão direito na pasta Predefinições (Presets) e escolha Importar predefinições. Repete pros 5 arquivos. A aula 1 mostra tudo em um minuto."],
+  ["Como eu instalo?","Você recebe um .zip com os 5 arquivos .prfpset e o manual em PDF. No Premiere, abra o painel Efeitos, clique com o botão direito na pasta Predefinições (Presets) e escolha Importar predefinições. Repete pros 5 arquivos. O manual em PDF mostra o passo a passo."],
   ["Como eu acho o preset certo no meio de 346?","Pelo nome. Eles estão separados em 5 pastas e em subpastas por tipo (shakes, slides, zooms, câmera, meme), e o nome diz o que fazem: IN é entrada, OUT é saída, [45 frames] é a duração. Também dá pra digitar o nome no campo de busca do painel Efeitos."],
   ["Precisa de plugin pago ou After Effects?","Não. Os presets usam efeitos que já vêm no Premiere Pro. A única exceção é o Fix Áudio, que usa um compressor de áudio do macOS: no Windows esse preset pode avisar que falta um efeito."],
-  ["Preciso saber editar pra usar?","Precisa do básico: importar, cortar e colocar um texto na timeline. As duas aulas mostram como instalar e aplicar os presets. Se você nunca abriu o Premiere, comece pelo curso, não pelo pack."],
-  ["É pagamento único ou assinatura?","Pagamento único: R$ 197 à vista ou em até 10x de R$ 19,70 no cartão, pela Hotmart. Sem mensalidade."],
+  ["Preciso saber editar pra usar?","Precisa do básico: importar, cortar e colocar um texto na timeline. O manual em PDF mostra como instalar, e aplicar é arrastar o preset em cima do clipe. Se você nunca abriu o Premiere, comece pelo curso, não pelo pack."],
+  ["É pagamento único ou assinatura?","Pagamento único: em até 10x de R$ 17,67 no cartão ou R$ 147 à vista, pela Hotmart. Sem mensalidade."],
   ["Posso usar em trabalho de cliente?","Pode. Uso comercial liberado nos seus projetos e nos dos seus clientes. O que não pode é revender ou distribuir o pack."],
   ["E se eu não gostar?","Você tem 7 dias pra pedir reembolso pela própria Hotmart, sem precisar justificar. Devolvemos 100% do valor."]
 ];
@@ -862,7 +395,7 @@ document.getElementById("cmp").innerHTML =
   CMP.map(r => `<div class="cmp-r"><div class="o">${r[0]}</div><div class="sem">${r[1]}</div><div class="com">${r[2]}</div></div>`).join("");
 
 document.getElementById("facil").innerHTML = FACIL.map(f => `
-  <div class="card"><span class="num">${f.n}</span><h3>${f.t}</h3><p>${esc(f.d)}</p></div>`).join("");
+  <div class="mini reveal"><span class="num">${f.n}</span><h3>${f.t}</h3><p>${esc(f.d)}</p></div>`).join("");
 
 /* --- catálogo --- */
 const pasta = (nome, n, dentro, raiz) =>
@@ -885,8 +418,8 @@ function bloco(nos, trilha){
   return out;
 }
 
-document.getElementById("catNav").innerHTML = ORDEM.map(nome =>
-  `<a href="#pk-${INFO[nome].id}">${INFO[nome].nav}<b>${N[nome]}</b></a>`).join("");
+document.getElementById("catNav").innerHTML = ORDEM.map((nome, k) =>
+  `<button type="button" role="tab" aria-selected="${k === 0}" data-go="${k}">${INFO[nome].nav}<b>${N[nome]}</b></button>`).join("");
 
 document.getElementById("catalogo").innerHTML = ORDEM.map(nome => {
   const p = CATALOGO.find(x => x.nome === nome), i = INFO[nome], longo = p.n > 40;
@@ -912,7 +445,7 @@ document.querySelectorAll(".pk-more").forEach(b => b.addEventListener("click", (
   b.setAttribute("aria-expanded", String(abrir));
   tree.classList.toggle("cut", !abrir);
   b.textContent = abrir ? "Mostrar menos" : b.dataset.label;
-  if (!abrir) b.closest(".pk").scrollIntoView({ block:"start" });
+  if (!abrir) { const top = b.closest(".pk").getBoundingClientRect().top; if (top < 0) scrollBy(0, top - 90); }
 }));
 
 /* busca: filtra os presets de todos os packs pelo nome (ou pela pasta) */
@@ -941,30 +474,80 @@ busca.addEventListener("input", () => {
   buscaRes.textContent = !q ? "" : total
     ? `${total} preset${total > 1 ? "s" : ""} com “${bruto}” em ${packs} pack${packs > 1 ? "s" : ""}`
     : `Nenhum preset com “${bruto}”. Tenta outra palavra: zoom, pop, shake, voz, LUT…`;
+  deckRefaz();
 });
 
-/* --- aulas, números, provas --- */
-document.getElementById("aulasGrid").innerHTML = AULAS.map(a => `
-  <div class="bonus">
-    <div class="rib">incluso</div>
-    <img class="thumb" src="${CONFIG.ASSETS + a.img}" alt="${esc(a.alt)}" loading="lazy">
-    <div class="aula">${a.n}</div>
-    <h3>${a.t}</h3>
-    <p>${esc(a.d)}</p>
-    <div class="val"><b>incluso no pack</b></div>
-  </div>`).join("");
+/* --- carrossel das pastas (mesmo esquema do CHAMAPRO: arrastar, setas, pontos e a puxadinha) --- */
+const reduzido = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const deck = document.getElementById("catalogo"), dots = document.querySelector(".dots");
+const abas = [...document.querySelectorAll("#catNav button")];
+const todos = [...deck.querySelectorAll(".pk")];
+const visiveis = () => todos.filter(c => !c.classList.contains("x"));
+let atual = -1;
+function marca(c){
+  const vis = visiveis(); atual = Math.max(0, vis.indexOf(c));
+  todos.forEach(k => k.classList.toggle("on", k === c));
+  [...dots.children].forEach((d, k) => d.classList.toggle("on", k === atual));
+  abas.forEach((a, k) => a.setAttribute("aria-selected", String(todos[k] === c)));
+}
+function vai(c){
+  if (!c) return;
+  deck.scrollTo({ left: c.offsetLeft - (deck.clientWidth - c.offsetWidth) / 2, behavior: reduzido ? "auto" : "smooth" });
+  marca(c);
+}
+function mede(){
+  const meio = deck.scrollLeft + deck.clientWidth / 2;
+  let melhor = null, dist = Infinity;
+  visiveis().forEach(c => { const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - meio); if (d < dist) { dist = d; melhor = c; } });
+  if (melhor) marca(melhor);
+}
+function deckRefaz(){
+  dots.innerHTML = visiveis().map(() => "<span></span>").join("");
+  abas.forEach((a, k) => a.classList.toggle("x", todos[k].classList.contains("x")));
+  deck.scrollTo({ left: 0 }); mede();
+}
+let pend = false;
+deck.addEventListener("scroll", () => { if (!pend) { pend = true; setTimeout(() => { pend = false; mede(); }, 80); } }, { passive:true });
+abas.forEach((a, k) => a.addEventListener("click", () => vai(todos[k])));
+document.querySelectorAll("[data-step]").forEach(b => b.addEventListener("click", () => {
+  const vis = visiveis(); vai(vis[(atual + Number(b.dataset.step) + vis.length) % vis.length]);
+}));
+deck.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); document.querySelector(`[data-step="${e.key === "ArrowRight" ? 1 : -1}"]`).click(); }
+});
+todos.forEach(c => c.addEventListener("click", e => { if (!c.classList.contains("on") && !e.target.closest("button")) vai(c); }));
+/* as pastas do painel no topo levam até a pasta certa do carrossel */
+document.querySelectorAll('a[href^="#pk-"]').forEach(a => a.addEventListener("click", e => {
+  const c = document.querySelector(a.getAttribute("href")); if (!c) return;
+  e.preventDefault();
+  document.getElementById("dentro").scrollIntoView({ behavior: reduzido ? "auto" : "smooth" });
+  setTimeout(() => vai(c), reduzido ? 0 : 450);
+}));
+deckRefaz();
 
-document.getElementById("numeros").innerHTML = NUMEROS.map(x => `
-  <div class="card"><span class="num">${x.n}</span><span class="file">${x.l}</span></div>`).join("");
-
-document.getElementById("mural").innerHTML =
-  DEPOS.map(d => `
-    <figure class="quote">
-      <p>"${esc(d.txt)}"</p>
-      <figcaption><span class="av"></span><div><b>${esc(d.n)}</b><span>${esc(d.r)}</span></div></figcaption>
-    </figure>`).join("") +
-  CONFIG.PROVAS.map(f => `
-    <figure><img src="${CONFIG.ASSETS + f}" alt="Mensagem de quem usa o pack" loading="lazy"></figure>`).join("");
+/* puxadinha: quando a pessoa para de rolar com o carrossel na tela, ele ensaia ir pro lado e volta.
+   No máximo 2 vezes, e nunca depois que ela já mexeu no carrossel. */
+if (!reduzido) {
+  let vezes = 0, mexeu = false, timer = 0, armado = true;
+  const parou = () => { mexeu = true; };
+  deck.addEventListener("pointerdown", parou, { passive:true });
+  deck.addEventListener("wheel", e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) parou(); }, { passive:true });
+  abas.forEach(a => a.addEventListener("click", parou));
+  document.querySelectorAll("[data-step]").forEach(b => b.addEventListener("click", parou));
+  const naTela = () => {
+    const r = deck.getBoundingClientRect(), vh = innerHeight;
+    const vis = Math.min(r.bottom, vh) - Math.max(r.top, 0);
+    return vis > Math.min(r.height, vh) * 0.6;
+  };
+  const puxa = () => {
+    if (mexeu || vezes >= 2 || !armado || !naTela()) return;
+    vezes++; armado = false;
+    deck.classList.remove("tug"); void deck.offsetWidth; deck.classList.add("tug");
+    setTimeout(() => deck.classList.remove("tug"), 1400);
+  };
+  new IntersectionObserver(en => { if (!en[0].isIntersecting) armado = true; }).observe(deck);
+  addEventListener("scroll", () => { clearTimeout(timer); timer = setTimeout(puxa, 450); }, { passive:true });
+}
 
 /* --- oferta --- */
 const INCLUI = [
@@ -975,7 +558,6 @@ const INCLUI = [
   `${N["BASIC PACK"]} presets do Basic Pack (zoom, motion blur, LUTs, 6 FPS)`,
   `${N["AUDIO PRO"]} presets de tratamento de áudio e voz`,
   `Manual de instalação em PDF`,
-  `2 aulas em vídeo: instalar e usar os presets`,
   `Uso comercial liberado nos seus projetos e nos de clientes`
 ];
 document.getElementById("inclui").innerHTML = INCLUI.map(i => `<li><i>◆</i><span>${i}</span></li>`).join("");
@@ -985,10 +567,12 @@ if (CONFIG.PRICE_OLD) {
   document.getElementById("priceOldRow").hidden = false;
 }
 document.getElementById("priceNow").textContent = CONFIG.PRICE_NOW;
-document.getElementById("priceAlt").textContent = CONFIG.PRICE_ALT;
+document.getElementById("parcN").textContent = CONFIG.PARC_N + "x R$";
+document.getElementById("parcVal").textContent = CONFIG.PARC_VAL;
 document.querySelectorAll(".sp-now").forEach(el => el.textContent = CONFIG.PRICE_NOW);
+document.querySelectorAll(".sp-parc").forEach(el => el.textContent = CONFIG.PARC_N + "x R$ " + CONFIG.PARC_VAL);
 
-document.getElementById("faq").innerHTML = FAQ.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+document.getElementById("faq").innerHTML = FAQ.map(f => `<details><summary>${f[0]}<svg><use href="#i-plus"/></svg></summary><p>${f[1]}</p></details>`).join("");
 document.getElementById("ano").textContent = new Date().getFullYear();
 document.getElementById("waLink").href =
   "https://wa.me/" + CONFIG.WHATSAPP + "?text=" + encodeURIComponent("Oi! Tenho uma dúvida sobre o CHAMAPACK.");
@@ -998,8 +582,37 @@ document.getElementById("waLink").href =
    ============================================================ */
 const io = new IntersectionObserver(ents => ents.forEach(en => {
   if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-}),{threshold:.12});
-document.querySelectorAll(".rv").forEach(el => io.observe(el));
+}),{ rootMargin:"0px 0px -8% 0px", threshold:.01 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* barra do topo fica sólida depois de rolar */
+const nav = document.getElementById("nav");
+const navSolid = () => nav.classList.toggle("solid", (scrollY || 0) > 40);
+addEventListener("scroll", navSolid, {passive:true}); navSolid();
+
+/* esteiras diagonais (mesmo sistema do CHAMAPRO) */
+const ICON = { "CHAMAPACK":"mark", "346 PRESETS":"check", "TEXTO":"text", "PNG":"image", "EFEITOS":"bolt", "CÂMERA":"zoom",
+  "ZOOM":"zoom", "ÁUDIO":"mic", "ARRASTA E SOLTA":"click", "SEM KEYFRAME NA MÃO":"bolt", "SÓ PREMIERE PRO":"check",
+  "WINDOWS E MAC":"laptop", "USO COMERCIAL":"check", "7 DIAS DE GARANTIA":"shield", "MANUAL EM PDF":"check", "LUT":"image", "VOZ":"mic" };
+const TIRAS = {
+  a: [{ cls:"band-a", ang:-3, dir:1, speed:95, words:["CHAMAPACK","346 PRESETS","TEXTO","PNG","EFEITOS","CÂMERA","ÁUDIO","ARRASTA E SOLTA","SÓ PREMIERE PRO"] }],
+  b: [
+    { cls:"band-c", ang:-4, dir:1, speed:105, words:["TEXTO","PNG","ZOOM","CÂMERA","LUT","VOZ","EFEITOS","SEM KEYFRAME NA MÃO"] },
+    { cls:"band-a", ang:3.5, dir:-1, speed:90, words:["CHAMAPACK","346 PRESETS","ARRASTA E SOLTA","WINDOWS E MAC","MANUAL EM PDF","USO COMERCIAL"] }
+  ],
+  c: [{ cls:"band-b", ang:2.5, dir:-1, speed:95, words:["CHAMAPACK","346 PRESETS","MANUAL EM PDF","USO COMERCIAL","7 DIAS DE GARANTIA","SÓ PREMIERE PRO"] }]
+};
+const pill = w => { const ic = ICON[w] || "check";
+  return `<span class="item"><span class="selo${ic === "mark" ? " mark" : ""}"><svg><use href="#i-${ic}"/></svg></span>${w}</span>`; };
+document.querySelectorAll("[data-tira]").forEach(el => {
+  el.innerHTML = (TIRAS[el.dataset.tira] || []).map(b => {
+    const set = [...b.words, ...b.words, ...b.words].map(pill).join("");
+    return `<div class="band ${b.cls}" data-dir="${b.dir}" data-ang="${b.ang}" style="--speed:${b.speed}s"><div class="track">${set}${set}</div></div>`;
+  }).join("");
+});
+const angulo = () => { const k = Math.min(2.4, Math.max(1, 1440 / innerWidth));
+  document.querySelectorAll(".band").forEach(b => b.style.setProperty("--ang", (Number(b.dataset.ang) * k).toFixed(2) + "deg")); };
+angulo(); addEventListener("resize", angulo);
 
 /* barra fixa "Quero o pack": aparece depois do topo e some enquanto a oferta está na tela */
 const sticky = document.getElementById("sticky"), oferta = document.getElementById("oferta");
