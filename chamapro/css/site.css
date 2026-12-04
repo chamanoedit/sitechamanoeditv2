@@ -157,6 +157,8 @@ svg { flex: none; }
 .pc-name svg { width: 30px; height: 30px; }
 .pc-price { margin: 10px 0 2px; font: 400 clamp(110px, 16vw, 150px)/0.95 var(--title); color: var(--fire); text-shadow: 0 0 40px rgba(255, 84, 0, 0.45); white-space: nowrap; }
 .pc-price small { font-size: 0.3em; vertical-align: 1.95em; margin-right: 8px; }
+.pc-parcelas { margin: 14px 0 -4px; font: 800 18px/1 var(--body); text-transform: uppercase; letter-spacing: 0.06em; color: #d8d8d8; }
+.pc-avista { margin: 6px 0 6px; font: 700 20px/1.2 var(--body); color: #fff; }
 .pc-note { margin: 0 0 24px; color: #a8a8a8; font-size: 15px; }
 .pc-safe { margin: 10px 0 0; font-size: 13px; color: #a8a8a8; }
 .pc-rule { display: flex; align-items: center; gap: 12px; margin: 24px 0 12px; font: 800 12px/1 var(--body); text-transform: uppercase; letter-spacing: 0.06em; color: var(--fire); }
